@@ -6,7 +6,7 @@ I build **local-first AI tools**: software that runs AI models on your own compu
 
 A local AI host and manager, with a guild hall to watch it work. Agent HQ runs models on your own PC (Ollama, LM Studio, llama.cpp, Jan…) and puts **ten AI agents** to work on your tasks around the clock: research, writing, plans and code.
 
-<a href="https://github.com/adabuzluoglu-dex/agent-hq"><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/main/site/assets/hero.jpg" alt="Agent HQ: ten AI agents at work in a 2.5D isometric guild hall" width="100%"></a>
+<a href="https://github.com/adabuzluoglu-dex/agent-hq"><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/v1.1.0/site/assets/hall.jpg" alt="Agent HQ: ten AI agents at work in a 2.5D isometric guild hall" width="100%"></a>
 
 - 🔒 **Private by default**: what the agents read and write never leaves your PC, and Offline mode stops their web searches too
 - 🛡️ **Bunker mode**: keeps working without internet, from an offline library of Wikipedia, medical and survival guides
@@ -16,12 +16,12 @@ A local AI host and manager, with a guild hall to watch it work. Agent HQ runs m
 
 <table>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/main/site/assets/look-cozy.jpg" alt="Cozy Island look"></td>
-    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/main/site/assets/look-pixel.jpg" alt="Retro Pixel look"></td>
+    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/v1.1.0/site/assets/look-cozy.jpg" alt="Cozy Island look"></td>
+    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/v1.1.0/site/assets/look-pixel.jpg" alt="Retro Pixel look"></td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/main/site/assets/look-space.jpg" alt="Space Station look"></td>
-    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/main/site/assets/look-cyber.jpg" alt="Neon City look"></td>
+    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/v1.1.0/site/assets/look-space.jpg" alt="Space Station look"></td>
+    <td><img src="https://raw.githubusercontent.com/adabuzluoglu-dex/agent-hq/v1.1.0/site/assets/look-cyber.jpg" alt="Neon City look"></td>
   </tr>
 </table>
 
